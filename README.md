@@ -1,17 +1,32 @@
-# SREctl
+# SREgenix
 
-Autonomous code review and reliability agent. Reviews pull requests with
-repository-aware context, writes unit tests and verifies they work before
-proposing them, executes untrusted code inside a hardened Kubernetes sandbox,
-and watches the same cluster for failing workloads.
+**Autonomous Code Review & Reliability Agent**
 
-TypeScript, Google ADK, Kubernetes.
+Developed by **Manaswini Padigannagari**
+
+An AI-powered code review and reliability agent that reviews pull requests
+using repository-aware context, generates and verifies unit tests, executes
+untrusted code in isolated Kubernetes sandboxes, and monitors cluster workloads
+to identify potential failures.
+
+**Tech stack:** TypeScript, Google ADK, Kubernetes.
 
 | | |
 | :-- | :-- |
 | **[Live dashboard &rarr;](https://srectl-dashboard-zacvpiwawq-el.a.run.app)** | Read-only console on Cloud Run, reading the live event store |
 | **[Target repository &rarr;](https://github.com/rajveer-09/srectl-target)** | The repository the agent reviews. Its reviews, findings and generated-test pull requests are public |
 | **[Source](https://github.com/rajveer-09/SREctl)** | This repository |
+
+## Key features
+
+- AI-powered pull request reviews with repository-aware context.
+- Automated unit test generation and execution.
+- Isolated Kubernetes sandboxes for untrusted code.
+- Intelligent retrieval using import graphs and vector embeddings.
+- Real-time Kubernetes workload monitoring.
+- Failure analysis with evidence-based hypotheses.
+- GitHub integration for review comments and pull requests.
+- Model fallback and token usage tracking.
 
 ## What it looks like
 
@@ -176,4 +191,4 @@ pnpm models               # model chain status and quota cooldowns
 
 ## License
 
-MIT © 2026 Rajveer Sharma
+MIT © 2026 Manaswini Padigannagari
